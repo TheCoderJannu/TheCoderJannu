@@ -10,7 +10,7 @@
 
 ### 🚀 About Me
 
-Computer Engineering student passionate about Web Development, Python &amp; AI/ML. I build projects, solve problems, and learn by creating.
+Fullstack Developer passionate about Web Development, Python &amp; AI/ML. I build projects, solve problems, and learn by creating.
 
 🔭 &nbsp;I'm currently working on **AI-powered projects and full-stack web applications**  
 🌱 &nbsp;I'm currently learning **Data Structures &amp; Algorithms, Machine Learning and advanced Web Development**  
